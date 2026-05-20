@@ -1,0 +1,13 @@
+connectors:
+  github:
+    enabled: true
+    default_org: ""
+
+  gitlab:
+    enabled: true
+    url: ""          # overrides GITLAB_URL env var when set
+    default_group: ""
+
+  jenkins:
+    enabled: false
+    url: ""          # overrides JENKINS_URL env var when set

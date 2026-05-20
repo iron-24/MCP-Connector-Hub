@@ -1,0 +1,13 @@
+connectors:
+  github:
+    enabled: true
+    default_org: "my-github-org"   # used as default when org is not passed to a tool
+
+  gitlab:
+    enabled: true
+    url: "https://gitlab.com"      # your GitLab instance URL (can also be GITLAB_URL env var)
+    default_group: "my-group"      # used as default when group is not passed to a tool
+
+  jenkins:
+    enabled: false                 # set to true and fill url + env vars to activate
+    url: "https://jenkins.example.com"
